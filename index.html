@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyShots v2</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell">
+      <div class="notch"></div>
+
+      <header class="top-bar">
+        <div>
+          <p class="eyebrow">Photographer booking marketplace</p>
+          <h1>MyShots v2</h1>
+        </div>
+        <button id="locationButton" class="chip" aria-label="Change location">📍 Austin, TX</button>
+      </header>
+
+      <section id="forYou" class="tab-page active">
+        <article class="hero-card">
+          <h2>Simple, local, trusted.</h2>
+          <p>Browse photographers, see Meta connection insights, and book in minutes.</p>
+        </article>
+
+        <div class="filter-row">
+          <label>
+            Category
+            <select id="categoryFilter"></select>
+          </label>
+          <label>
+            Budget
+            <select id="priceFilter">
+              <option value="999">Any</option>
+              <option value="120">Up to $120/hr</option>
+              <option value="180">Up to $180/hr</option>
+              <option value="250">Up to $250/hr</option>
+              <option value="350">Up to $350/hr</option>
+            </select>
+          </label>
+        </div>
+
+        <section id="gallery" class="gallery"></section>
+      </section>
+
+      <section id="search" class="tab-page">
+        <article class="hero-card">
+          <h2>Search</h2>
+          <p>Find by photographer name, category, or specialty.</p>
+        </article>
+        <label class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Try: wedding, senior, headshots..." />
+        </label>
+        <section id="searchResults" class="gallery"></section>
+      </section>
+
+      <section id="saved" class="tab-page">
+        <article class="hero-card">
+          <h2>Saved picks</h2>
+          <p>Your pinned photographers and quick links to availability.</p>
+        </article>
+        <section id="savedList" class="gallery"></section>
+      </section>
+
+      <section id="profilePage" class="profile-page hidden" aria-live="polite"></section>
+
+      <nav class="tab-bar" id="tabBar">
+        <button data-tab="forYou" class="active">For You</button>
+        <button data-tab="search">Search</button>
+        <button data-tab="saved">Saved</button>
+      </nav>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
