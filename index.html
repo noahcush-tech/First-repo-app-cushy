@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyShots</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell">
+      <div class="notch"></div>
+      <header class="top-bar">
+        <div>
+          <p class="eyebrow">Discover local talent</p>
+          <h1>MyShots</h1>
+        </div>
+        <button id="locationButton" class="chip">📍 Austin, TX</button>
+      </header>
+
+      <section id="forYou" class="tab-page active">
+        <article class="hero-card">
+          <h2>Your creative network, curated.</h2>
+          <p>
+            Browse trusted photographers for weddings, prom, social media, corporate, and more.
+          </p>
+        </article>
+
+        <div class="filter-row">
+          <label>
+            Category
+            <select id="categoryFilter"></select>
+          </label>
+          <label>
+            Max Price / hr
+            <select id="priceFilter">
+              <option value="999">Any</option>
+              <option value="100">$100</option>
+              <option value="150">$150</option>
+              <option value="200">$200</option>
+              <option value="300">$300</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="filter-row">
+          <label>
+            Min Rating
+            <select id="ratingFilter">
+              <option value="0">Any</option>
+              <option value="4">4.0+</option>
+              <option value="4.5">4.5+</option>
+              <option value="4.8">4.8+</option>
+            </select>
+          </label>
+          <label>
+            Max Distance
+            <select id="distanceFilter">
+              <option value="99">Any</option>
+              <option value="3">3 miles</option>
+              <option value="8">8 miles</option>
+              <option value="15">15 miles</option>
+            </select>
+          </label>
+        </div>
+
+        <section id="gallery" class="gallery"></section>
+      </section>
+
+      <section id="search" class="tab-page">
+        <article class="hero-card">
+          <h2>Search everything</h2>
+          <p>Find by name, niche, or vibe and compare instantly.</p>
+        </article>
+        <label class="search-wrap">
+          <input id="searchInput" type="search" placeholder="Try: wedding, promo, headshots..." />
+        </label>
+        <section id="searchResults" class="gallery"></section>
+      </section>
+
+      <section id="saved" class="tab-page">
+        <article class="hero-card">
+          <h2>Picked photographers</h2>
+          <p>Your pinned creators are stored here for quick booking later.</p>
+        </article>
+        <section id="savedList" class="gallery"></section>
+      </section>
+
+      <nav class="tab-bar">
+        <button data-tab="forYou" class="active">For You</button>
+        <button data-tab="search">Search</button>
+        <button data-tab="saved">Saved</button>
+      </nav>
+    </main>
+
+    <dialog id="profileModal">
+      <article class="profile-sheet">
+        <button id="closeModal" class="close-btn">✕</button>
+        <div id="profileContent"></div>
+      </article>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
